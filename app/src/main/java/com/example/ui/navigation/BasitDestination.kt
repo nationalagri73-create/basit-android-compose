@@ -2,18 +2,18 @@ package com.example.ui.navigation
 
 import androidx.annotation.StringRes
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.outlined.ReceiptLong
+import androidx.compose.material.icons.automirrored.rounded.ReceiptLong
 import androidx.compose.material.icons.outlined.CreditCard
 import androidx.compose.material.icons.outlined.Explore
 import androidx.compose.material.icons.outlined.Home
 import androidx.compose.material.icons.outlined.LocalOffer
 import androidx.compose.material.icons.outlined.PersonOutline
-import androidx.compose.material.icons.outlined.ReceiptLong
 import androidx.compose.material.icons.rounded.CreditCard
 import androidx.compose.material.icons.rounded.Explore
 import androidx.compose.material.icons.rounded.Home
 import androidx.compose.material.icons.rounded.LocalOffer
 import androidx.compose.material.icons.rounded.Person
-import androidx.compose.material.icons.rounded.ReceiptLong
 import androidx.compose.ui.graphics.vector.ImageVector
 import com.example.R
 
@@ -49,8 +49,8 @@ enum class BasitDestination(
         route = "orders",
         labelRes = R.string.nav_orders,
         headerTitleRes = R.string.orders_title,
-        selectedIcon = Icons.Rounded.ReceiptLong,
-        unselectedIcon = Icons.Outlined.ReceiptLong,
+        selectedIcon = Icons.AutoMirrored.Rounded.ReceiptLong,
+        unselectedIcon = Icons.AutoMirrored.Outlined.ReceiptLong,
         testTag = "nav_orders",
     ),
     CARD(

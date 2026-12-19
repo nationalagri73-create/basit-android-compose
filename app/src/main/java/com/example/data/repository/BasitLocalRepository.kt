@@ -257,5 +257,12 @@ class BasitLocalRepository(
         )
     }
 
-    private fun generateRefSuffix(): String = (System.currentTimeMillis() % 9000 + 1000).toString()
+    private fun generateRefSuffix(): String {
+        val randomPart = java.util.UUID.randomUUID().toString()
+            .replace("-", "")
+            .take(4)
+            .uppercase()
+        val timePart = (System.nanoTime() and 0xFFFF).toString(16).uppercase().padStart(4, '0')
+        return "$timePart$randomPart"
+    }
 }
