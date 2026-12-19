@@ -1,0 +1,148 @@
+<resources>
+    <string name="app_name">باسط - BASIT</string>
+    <string name="brand_ar">باسط</string>
+    <string name="brand_en">BASIT</string>
+    <string name="brand_tagline">منصة باسط المتكاملة</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_destinations">الوجهات</string>
+    <string name="nav_orders">طلباتي</string>
+    <string name="nav_card">بطاقتي</string>
+    <string name="nav_offers">العروض</string>
+    <string name="nav_account">حسابي</string>
+
+    <!-- Common Actions & Accessibility -->
+    <string name="cd_brand_logo">شعار تطبيق باسط</string>
+    <string name="cd_notifications">الإشعارات</string>
+    <string name="cd_cart">سلة الطلبات</string>
+    <string name="cd_search">بحث</string>
+    <string name="cd_clear_search">مسح البحث</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_chevron">عرض التفاصيل</string>
+    <string name="cd_card_qr">رمز الهوية الرقمية</string>
+    <string name="search_placeholder">ابحث عن توريد وجبات، برامج غذائية، أو وجهات...</string>
+    <string name="action_order_now">اطلب الآن</string>
+    <string name="action_activate_card">فعل الكارت</string>
+    <string name="action_card_activated">تم تفعيل الكارت</string>
+    <string name="action_view_all">عرض الكل</string>
+    <string name="action_copy_code">نسخ الكود</string>
+    <string name="action_code_copied">تم نسخ الكود</string>
+
+    <!-- Screen 1: Home -->
+    <string name="home_hero_badge">وجبات باسط</string>
+    <string name="home_hero_title">وجبات ساخنة\nبمواصفات عالية</string>
+    <string name="home_hero_subtitle">مستقبل الإعاشة والخدمات المتكاملة في تطبيق واحد</string>
+    <string name="home_services_section">الخدمات الرئيسية</string>
+    <string name="service_exclusive_discounts">خصومات\nحصرية</string>
+    <string name="service_meals_catering">وجبات\nوإعاشة</string>
+    <string name="service_corporate_contracts">عقود\nالشركات</string>
+    <string name="service_enterprise_pkg">باقة باسط\nللمؤتمرات</string>
+    <string name="service_rewards">مزايا\nاستثنائية</string>
+    <string name="service_deals">عروض\nومفاجآت</string>
+    <string name="home_quick_banner_title">التعاقدات اليومية والتوريد المستمر</string>
+    <string name="home_quick_banner_desc">جاهز لربط جدول التوريد وحالة الشحنات اليومية</string>
+    <string name="home_quick_banner_cta">استعراض طلباتي</string>
+
+    <!-- Screen 2: Destinations -->
+    <string name="destinations_title">الوجهات والقطاعات</string>
+    <string name="destinations_subtitle">برامج تغذية وتوريد متخصصة لكل قطاع</string>
+    <string name="dest_stadiums_tag">الزي رقم 10</string>
+    <string name="dest_stadiums_title">الملاعب والأكاديميات\nالرياضية المعتمدة</string>
+    <string name="dest_stadiums_desc">برامج غذائية رياضية متوازنة للفرق والأكاديميات</string>
+    <string name="dest_umrah_tag">خدمة متكاملة</string>
+    <string name="dest_umrah_title">عمرة طوال العام\nمع تطبيق باسط</string>
+    <string name="dest_umrah_desc">تغذية الصفوة والمعتمرين بمعايير جودة عالية</string>
+    <string name="dest_umrah_cta">اطلب لعمرة</string>
+    <string name="dest_grid_title">القطاعات والبرامج المتوفرة</string>
+    <string name="dest_export_title">حصاد النيل الأخضر</string>
+    <string name="dest_export_sub">التصدير الزراعي</string>
+    <string name="dest_restaurants_title">تطوير المطاعم</string>
+    <string name="dest_restaurants_sub">القائمة وتشغيل المطابخ</string>
+    <string name="dest_umrah_short">رحلات العمرة</string>
+    <string name="dest_umrah_short_sub">باقات الإعاشة الموسمية</string>
+    <string name="dest_stadiums_short">الملاعب الرياضية</string>
+    <string name="dest_stadiums_short_sub">الأكاديميات والأندية</string>
+
+    <!-- Screen 3: Orders -->
+    <string name="orders_title">طلباتي والتوريدات</string>
+    <string name="orders_subtitle">متابعة الوجبات، التوريدات، والتعاقدات اليومية</string>
+    <string name="orders_tab_all">الكل</string>
+    <string name="orders_tab_meals">وجبات</string>
+    <string name="orders_tab_supplies">توريدات</string>
+    <string name="orders_tab_contracts">عقود</string>
+    <string name="orders_section_label">سجل التوريد اليومي</string>
+    <string name="status_delivered">تم التسليم</string>
+    <string name="status_in_progress">قيد التنفيذ</string>
+    <string name="status_under_review">قيد المراجعة</string>
+    <string name="order_meals_title">توريد وجبات الوردية</string>
+    <string name="order_meals_meta">قسم الإعاشة • مرجع #BS-1042</string>
+    <string name="order_meals_time">تم التسليم اليوم</string>
+    <string name="order_produce_title">شحنة خضروات وفواكه</string>
+    <string name="order_produce_meta">قسم التوريدات • مرجع #BS-1039</string>
+    <string name="order_produce_time">قيد التجهيز والشحن</string>
+    <string name="order_dates_title">طلب كرتونة تمر</string>
+    <string name="order_dates_meta">قسم التوريدات • مرجع #BS-1035</string>
+    <string name="order_dates_time">بانتظار الاعتماد</string>
+    <string name="order_contract_title">عقد إعاشة شهري — موقع 3</string>
+    <string name="order_contract_meta">قسم العقود • مرجع #CT-208</string>
+    <string name="order_contract_time">ساري • مراجعة التجديد</string>
+    <string name="orders_empty_title">لا توجد عناصر في هذا التصنيف حالياً</string>
+    <string name="orders_empty_desc">سيتم عرض البيانات الفعلية هنا بمجرد ربط مصدر الطلبات</string>
+
+    <!-- Screen 4: Card -->
+    <string name="card_title">بطاقتي</string>
+    <string name="card_subtitle">كارت المزايا والهوية الرقمية للعمال</string>
+    <string name="card_holder_label">بطاقة البصمة • كارت النشاط</string>
+    <string name="card_holder_name">اسم الموظف / العضو</string>
+    <string name="card_member_id">MEMBER ID: BASIT-0000001</string>
+    <string name="card_status_pending">جاهز للتفعيل</string>
+    <string name="card_status_active">مفعل</string>
+    <string name="card_badge_top">الهوية الرقمية</string>
+    <string name="card_features_title">مميزات الكارت</string>
+    <string name="card_feat_discounts">خصومات\nوخدمات</string>
+    <string name="card_feat_rewards">مزايا\nومكافآت</string>
+    <string name="card_feat_points">نقاط\nومكافآت</string>
+    <string name="card_activity_title">مشاركتك وامتيازاتك</string>
+    <string name="card_activity_desc">مساحة مخصصة لعرض رصيد النقاط، الخصومات المفعلة، وسجل الاستخدام</string>
+    <string name="card_points_label">رصيد النقاط</string>
+    <string name="card_tier_label">فئة البطاقة</string>
+    <string name="card_tier_value">الذهبية</string>
+    <string name="card_activated_hint">الواجهة جاهزة لربط رمز QR وبيانات التفعيل الفعلية</string>
+
+    <!-- Screen 5: Offers -->
+    <string name="offers_title">العروض والمزايا</string>
+    <string name="offers_subtitle">عروض الجمعة والتخفيضات الكبرى للمنشآت</string>
+    <string name="offers_hero_badge">تخفيضات كبرى</string>
+    <string name="offers_hero_title">عروض الجمعة</string>
+    <string name="offers_hero_desc">باقات إعاشة وتوريدات بخصومات موسمية حصرية</string>
+    <string name="offers_friday_section">عروض الجمعة</string>
+    <string name="offers_major_section">التخفيضات الكبرى</string>
+    <string name="offer_1_badge">خصم حتى 25%</string>
+    <string name="offer_1_title">توريد الوجبات\nالموسمية</string>
+    <string name="offer_1_code">GOLD #D4AF37</string>
+    <string name="offer_2_badge">خصم خاص</string>
+    <string name="offer_2_title">التموين والعقود\nالمتكررة</string>
+    <string name="offer_2_code">OLIVE #B4A532</string>
+    <string name="offer_3_badge">عرض الجملة</string>
+    <string name="offer_3_title">سلال الخضروات\nوالفواكه الطازجة</string>
+    <string name="offer_3_sub">مخصص للمنشآت والمطاعم</string>
+    <string name="offer_4_badge">باقة الشركات</string>
+    <string name="offer_4_title">عقود الإعاشة\nالربع سنوية</string>
+    <string name="offer_4_sub">تسعير مخصص حسب العدد</string>
+
+    <!-- Screen 6: Account -->
+    <string name="account_title">حسابي والمنشأة</string>
+    <string name="account_member_name">اسم المستخدم</string>
+    <string name="account_member_role">عضو باسط</string>
+    <string name="account_org_title">شركة متعاقدة</string>
+    <string name="account_org_subtitle">ملف المنشأة جاهز للربط</string>
+    <string name="account_section_manage">إدارة الحساب والمنشأة</string>
+    <string name="account_personal_info">بياناتي الشخصية</string>
+    <string name="account_company_contracts">بيانات المنشأة والعقود</string>
+    <string name="account_invoices">الفواتير والمدفوعات</string>
+    <string name="account_support">الدعم الفني</string>
+    <string name="account_settings">الإعدادات</string>
+    <string name="account_logout">تسجيل الخروج</string>
+    <string name="account_foundation_note">باسط • جاهز لربط البيانات والحسابات</string>
+</resources>
