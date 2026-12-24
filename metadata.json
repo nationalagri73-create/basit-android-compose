@@ -1,6 +1,6 @@
 {
-  "name": "باسط - BASIT",
-  "description": "منصة الإعاشة والتوريد المتكاملة — الأساس البصري ونظام التصميم وهيكل التنقل للواجهات الست الرئيسية",
+  "name": "نُطق - Nutq",
+  "description": "تطبيق تعلم النقحرة الصوتية والكلام المتصل وخطف الجمل بالإنجليزية والإسبانية والأوردو بصوت أنثوي واضح",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

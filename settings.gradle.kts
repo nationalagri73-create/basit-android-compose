@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "BASIT"
+rootProject.name = "Nutq"
 
 include(":app")

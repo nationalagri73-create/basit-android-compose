@@ -2,65 +2,59 @@ package com.example.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-/**
- * Approved BASIT (باسط) Design Tokens — Updated to match the official brand poster.
- * Pure white (#FFFFFF) remains the primary canvas background across the entire app.
- */
-object BasitColors {
-    // Primary Pure White Backgrounds & Surfaces (الأرضية الأساسية)
-    val BackgroundWhite = Color(0xFFFFFFFF)
-    val SurfaceCrisp = Color(0xFFFFFFFF)
-    val SurfaceSubtle = Color(0xFFFCF9FB)
-    val SurfaceField = Color(0xFFF8F3F7)
-    val BorderHairline = Color(0xFFEDE3EA)
-    val BorderStrong = Color(0xFFDBCBD6)
+object NutqColors {
+    val StudioIvory = Color(0xFFF8F7F4)
+    val CardWhite = Color(0xFFFFFFFF)
+    val PaperSubtle = Color(0xFFF1EFEA)
+    val FieldSurface = Color(0xFFF5F3EE)
 
-    // Official Radiant Burgundy / Wine-Magenta Palette (العنابي المتوهج الأصلي)
-    val BurgundyWine = Color(0xFF2C0420)
-    val BurgundyDeep = Color(0xFF540A3D)
-    val BurgundyPrimary = Color(0xFF7E1159)
-    val BurgundyGlow = Color(0xFFB21A68)
-    val BurgundyBright = Color(0xFFC92878)
-    val BurgundySoftContainer = Color(0xFFF9EDF4)
-    val BurgundyMutedContainer = Color(0xFFF0DFEA)
+    val DeepIndigo = Color(0xFF17153B)
+    val IndigoPrimary = Color(0xFF2E2A85)
+    val ElectricIndigo = Color(0xFF4338CA)
+    val IndigoSoft = Color(0xFFEEF2FF)
+    val IndigoBorder = Color(0xFFC7D2FE)
 
-    // Original Logo Emblem Violet-Plum Accents
-    val LogoHighlight = Color(0xFFC24EC8)
-    val LogoMid = Color(0xFF8E1F82)
-    val LogoDeep = Color(0xFF520D47)
-    val LogoPearlTop = Color(0xFFFFFFFF)
-    val LogoPearlWarm = Color(0xFFF2E4C8)
+    // Crisp female voice acoustic accent
+    val AcousticRose = Color(0xFFD91645)
+    val AcousticRoseSoft = Color(0xFFFFEFF3)
+    val AcousticRoseBorder = Color(0xFFFECDD3)
+    val WarmGold = Color(0xFFB45309)
 
-    // Official Royal Gold Metallic Palette (الذهبي الملكي الأصلي)
-    val RoyalGold = Color(0xFFD4AF37)
-    val RoyalGoldOlive = Color(0xFFB4A532)
-    val RoyalGoldMid = Color(0xFFDFB848)
-    val RoyalGoldLight = Color(0xFFF4DC82)
-    val RoyalGoldShimmer = Color(0xFFFBF0BE)
-    val RoyalGoldDeep = Color(0xFF9B7514)
-    val RoyalGoldSoftContainer = Color(0xFFFDF7E3)
-    val RoyalGoldBorder = Color(0xFFE7CE7A)
+    // High-contrast ink hierarchy for razor-sharp readability
+    val InkPrimary = Color(0xFF0F172A)
+    val InkSecondary = Color(0xFF334155)
+    val InkMuted = Color(0xFF475569)
+    val BorderHairline = Color(0xFFE2DDD3)
+    val BorderStrong = Color(0xFFCBD5E1)
 
-    // Text & Neutrals
-    val TextPrimary = Color(0xFF1F111A)
-    val TextSecondary = Color(0xFF665560)
-    val TextTertiary = Color(0xFF92828D)
-    val IconInactive = Color(0xFF7D6B77)
-    val OnBurgundy = Color(0xFFFFFFFF)
-    val OnGold = Color(0xFF2D1C05)
+    // Language 1: English (EN)
+    val EnglishAccent = Color(0xFF1D4ED8)
+    val EnglishContainer = Color(0xFFEFF6FF)
+    val EnglishBorder = Color(0xFF93C5FD)
 
-    // Semantic Status Badge Colors
-    val StatusDeliveredBg = Color(0xFFEDF5E8)
-    val StatusDeliveredContent = Color(0xFF2F6B29)
-    val StatusProgressBg = Color(0xFFFDF7E3)
-    val StatusProgressContent = Color(0xFF8D6F0D)
-    val StatusReviewBg = Color(0xFFF9EDF4)
-    val StatusReviewContent = Color(0xFF7E1159)
+    // Language 2: Spanish (ES)
+    val SpanishAccent = Color(0xFFC2410C)
+    val SpanishContainer = Color(0xFFFFF7ED)
+    val SpanishBorder = Color(0xFFFDBA74)
 
-    // Supporting Sector Accents
-    val SectorEmerald = Color(0xFF1D6244)
-    val SectorEmeraldSoft = Color(0xFFEBF5EF)
-    val SectorNight = Color(0xFF330C2B)
-    val SectorWarmAmber = Color(0xFFB87618)
-    val SectorAmberSoft = Color(0xFFFDF3E3)
+    // Language 3: Urdu (UR)
+    val UrduAccent = Color(0xFF047857)
+    val UrduContainer = Color(0xFFECFDF5)
+    val UrduBorder = Color(0xFF6EE7B7)
+
+    // Connected Speech Rule Colors
+    val ContractionContent = Color(0xFF6D28D9)
+    val ContractionContainer = Color(0xFFF5F3FF)
+    val LinkingContent = Color(0xFF0369A1)
+    val LinkingContainer = Color(0xFFE0F2FE)
+    val ElisionContent = Color(0xFFBE123C)
+    val ElisionContainer = Color(0xFFFFE4E6)
+    val ReductionContent = Color(0xFFB45309)
+    val ReductionContainer = Color(0xFFFEF3C7)
+
+    // Mastery / Quiz Status
+    val SuccessContent = Color(0xFF065F46)
+    val SuccessContainer = Color(0xFFD1FAE5)
+    val ErrorContent = Color(0xFF991B1B)
+    val ErrorContainer = Color(0xFFFEE2E2)
 }
